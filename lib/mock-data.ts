@@ -1,4 +1,4 @@
-// Mock data for StadiumGPT – FIFA World Cup 2026
+// Mock data for Stadium – FIFA World Cup 2026
 
 export const mockUser = {
   name: "Alex",
